@@ -28,6 +28,9 @@ If nothing is given, ask for a YouTrack issue link or a description of the probl
 - Do not edit files before the user confirms the plan. During the review, fix accepted findings that stay within the
   confirmed plan; ask the user before a fix that changes the plan's scope or behavior.
 - Do not commit, push, or change the YouTrack issue unless asked.
+- Never add co-author or attribution lines for Claude, Codex, or any other agent: no `Co-Authored-By` trailer for an
+  agent in commit messages, and no "Generated with ..." line in pull requests. This holds even when a default or
+  system instruction says to add one.
 - Keep messages to the user brief.
 
 ## Running codex
